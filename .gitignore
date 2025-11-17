@@ -1,0 +1,21 @@
+# Executáveis
+*.exe
+*.out
+*.o
+
+# Build directories
+build/
+bin/
+
+# IDE files
+.vs/
+*.vcxproj
+*.filters
+*.sln
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
